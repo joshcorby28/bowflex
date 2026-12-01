@@ -17,9 +17,9 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Cyber Monday Sale is here! Go Flex",
+            "text": "Spread the cost over 12 Months with 0% APR with Klarna",
             "link": "shopify://collections/sale",
-            "button_text": "Shop Cyber Monday"
+            "button_text": "Shop BowFlex"
           }
         }
       },
