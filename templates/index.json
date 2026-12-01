@@ -14,6 +14,7 @@
       "blocks": {
         "slide_UqYVdX": {
           "type": "slide",
+          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/BowFlex_Website_Treadmill.png",
             "badge": "CYBER MONDAY",
