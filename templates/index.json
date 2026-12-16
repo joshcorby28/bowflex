@@ -9,6 +9,16 @@
  */
 {
   "sections": {
+    "custom_liquid_pVyBzM": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  #shopify-section-{{ section.id }},\n  #shopify-section-{{ section.id }} :has(.bfx-xmas-notice) {\n    box-sizing: border-box;\n    width: 100% !important;\n    max-width: none !important;\n    height: auto !important;\n    min-height: 0 !important;\n    margin: 0 !important;\n    padding: 0 !important;\n    background: #181a17 !important;\n  }\n\n  .bfx-xmas-notice {\n    box-sizing: border-box;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 14px;\n    width: 100%;\n    max-width: none;\n    margin: 0;\n    padding: 16px 24px;\n    border: 0;\n    border-radius: 0;\n    background: #181a17;\n    color: #fff;\n    font-family: inherit;\n    text-align: center;\n  }\n\n  .bfx-xmas-notice__icon {\n    flex: 0 0 26px;\n    width: 26px;\n    height: 26px;\n    color: #d6ffa6;\n  }\n\n  .bfx-xmas-notice .bfx-xmas-notice__text {\n    margin: 0;\n    color: #f4f5f1;\n    font-size: 14px;\n    line-height: 1.6;\n  }\n\n  .bfx-xmas-notice .bfx-xmas-notice__title {\n    margin-right: 8px;\n    color: #d6ffa6;\n    font-weight: 700;\n  }\n\n  .bfx-xmas-notice .bfx-xmas-notice__text strong {\n    color: #fff;\n    font-weight: 700;\n  }\n\n  @media (max-width: 600px) {\n    .bfx-xmas-notice {\n      gap: 12px;\n      padding: 15px 20px;\n      text-align: left;\n    }\n\n    .bfx-xmas-notice .bfx-xmas-notice__title {\n      display: block;\n      margin: 0 0 3px;\n    }\n\n    .bfx-xmas-notice .bfx-xmas-notice__text {\n      font-size: 12px;\n    }\n  }\n</style>\n\n<aside class=\"bfx-xmas-notice\" aria-label=\"Christmas delivery update\">\n  <svg\n    class=\"bfx-xmas-notice__icon\"\n    viewBox=\"0 0 24 24\"\n    fill=\"none\"\n    stroke=\"currentColor\"\n    stroke-width=\"1.5\"\n    stroke-linecap=\"round\"\n    stroke-linejoin=\"round\"\n    aria-hidden=\"true\"\n    focusable=\"false\"\n  >\n    <path d=\"M3 6h11v11H3zM14 10h4l3 4v3h-7M3 10h5\"/>\n    <circle cx=\"6.5\" cy=\"18\" r=\"2\" fill=\"#181a17\"/>\n    <circle cx=\"17.5\" cy=\"18\" r=\"2\" fill=\"#181a17\"/>\n  </svg>\n\n  <p class=\"bfx-xmas-notice__text\">\n    <span class=\"bfx-xmas-notice__title\">Christmas delivery update</span>\n    Our pre-Christmas delivery cut-off has now passed.\n    <strong>New orders will be delivered after Christmas.</strong>\n  </p>\n</aside>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
     "swiper_hero_xmHPW8": {
       "type": "swiper-hero",
       "blocks": {
@@ -386,6 +396,7 @@
     }
   },
   "order": [
+    "custom_liquid_pVyBzM",
     "swiper_hero_xmHPW8",
     "cta_bar_3ccn7H",
     "featured_collection_T7NDHP",
