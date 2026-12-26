@@ -24,15 +24,14 @@
       "blocks": {
         "slide_UqYVdX": {
           "type": "slide",
-          "disabled": true,
           "settings": {
             "image": "shopify://shop_images/BowFlex_Website_Treadmill.png",
-            "badge": "CYBER MONDAY",
+            "badge": "BOXING DAY SALE",
             "badge_color": "#ff6363",
-            "heading": "Flex more. Spend less.",
-            "subtext": "Big goals start at home. Shop Cyber Monday offers on BowFlex equipment and take your training further.",
-            "small_text": "Get a FREE BowFlex Heart Rate Band with any compatible cardio product. Add both to your basket—the band is free.",
-            "button_label": "Shop Cyber Monday",
+            "heading": "THE BOWFLEX BOXING DAY SALE",
+            "subtext": "Your next chapter starts with your next move. Explore Boxing Day offers on selected BowFlex treadmills, Max Trainers and strength essentials. Find your favourites and build a setup that works for you.",
+            "small_text": "Big plans. Stronger beginnings.",
+            "button_label": "Shop the Boxing Day sale",
             "button_link": "shopify://collections/sale"
           }
         },
