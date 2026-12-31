@@ -26,12 +26,12 @@
           "type": "slide",
           "settings": {
             "image": "shopify://shop_images/BowFlex_Website_Treadmill.png",
-            "badge": "BOXING DAY SALE",
+            "badge": "HAPPY NEW YEAR",
             "badge_color": "#ff6363",
-            "heading": "THE BOWFLEX BOXING DAY SALE",
-            "subtext": "Your next chapter starts with your next move. Explore Boxing Day offers on selected BowFlex treadmills, Max Trainers and strength essentials. Find your favourites and build a setup that works for you.",
-            "small_text": "Big plans. Stronger beginnings.",
-            "button_label": "Shop the Boxing Day sale",
+            "heading": "LET’S MAKE2027 COUNT.",
+            "subtext": "Wishing you a happy New Year from everyone at BowFlex. Start your fitness resolution with equipment that fits your goals—from treadmills and Max Trainers to strength essentials. Make your next fitness purchase the start of a routine that keeps you moving.",
+            "small_text": "Your goals. Your pace. Your year.",
+            "button_label": "Start your 2027",
             "button_link": "shopify://collections/sale"
           }
         },
