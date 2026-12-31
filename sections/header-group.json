@@ -17,7 +17,7 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Shop the Boxing Day sale",
+            "text": "Shop the NewYears sale",
             "link": "shopify://collections/sale",
             "button_text": "Shop BowFlex"
           }
